@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+yt-dlp
+openai-whisper
+ffmpeg-python
+googletrans
+elevenlabs
+sqlalchemy
+python-dotenv
+python-multipart
+aiofiles
+pydantic
+pydantic-settings
+requests
+setuptools
